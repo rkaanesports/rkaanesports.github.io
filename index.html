@@ -5,8 +5,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080808">
-<meta name="description" content="Rkaan eSports - Play, Compete and Win. Discover BGMI tournaments and download the official app.">
+<meta name="description" content="Rkaan eSports - Play, Compete and Win.">
 <title>Rkaan eSports | Official Website</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
 
@@ -27,16 +28,13 @@ header{position:sticky;top:0;z-index:100;background:#080808ed;border-bottom:1px 
 .links{display:flex;gap:30px;align-items:center}
 .links a{font-size:18px;font-weight:700;transition:.3s}
 .links a:hover{color:var(--red)}
-.menu{display:none;background:none;border:0;color:white;font-size:30px}
+.menu{display:none;background:none;border:0;color:white;font-size:30px;cursor:pointer}
 .btn{display:inline-block;padding:12px 24px;background:linear-gradient(120deg,#f22,#940014,#e50920);border:1px solid #ff344a;border-radius:8px;color:white;font-size:18px;font-weight:700;box-shadow:0 0 18px #e5092040;transition:.3s}
 .btn:hover{transform:translateY(-3px);box-shadow:0 0 25px #e5092080}
 .btn-outline{background:#111;border:1px solid #aaa;box-shadow:none}
 
 /* HERO */
-.hero{position:relative;overflow:hidden;min-height:530px;display:flex;align-items:center;background:
-radial-gradient(ellipse at 85% 40%,#6b101b 0%,transparent 42%),
-radial-gradient(ellipse at 10% 80%,#4a080e 0%,transparent 40%),
-linear-gradient(110deg,#080808,#17090b,#080808)}
+.hero{position:relative;overflow:hidden;min-height:530px;display:flex;align-items:center;background:radial-gradient(ellipse at 85% 40%,#6b101b 0%,transparent 42%),radial-gradient(ellipse at 10% 80%,#4a080e 0%,transparent 40%),linear-gradient(110deg,#080808,#17090b,#080808)}
 .hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 70px,#ffffff06 71px 73px)}
 .hero-content{position:relative;z-index:2;max-width:650px;padding:75px 0}
 .eyebrow{color:#ff354b;letter-spacing:5px;font-size:15px;font-weight:700}
@@ -54,7 +52,7 @@ linear-gradient(110deg,#080808,#17090b,#080808)}
 .feature span{display:block;color:#ff263f;font-size:27px;margin-bottom:6px}
 
 /* SECTIONS */
-section.content{padding:75px 0}
+section.content{padding:75px 0;scroll-margin-top:85px}
 .section-heading{font-family:Orbitron,sans-serif;font-size:clamp(22px,4vw,32px);margin-bottom:12px}
 .section-heading span{color:var(--red)}
 .section-sub{font-size:18px;color:#999;margin-bottom:30px}
@@ -70,7 +68,7 @@ section.content{padding:75px 0}
 .tournament-info .btn{width:100%;text-align:center}
 
 /* APP */
-.app-section{background:linear-gradient(110deg,#21080c,#090909 70%);border-top:1px solid #76101d;border-bottom:1px solid #76101d;padding:65px 0}
+.app-section{background:linear-gradient(110deg,#21080c,#090909 70%);border-top:1px solid #76101d;border-bottom:1px solid #76101d;padding:65px 0;scroll-margin-top:85px}
 .app-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px}
 .app-section h2{font-family:Orbitron;font-size:clamp(25px,4vw,38px);margin-bottom:15px}
 .app-section h2 span{color:var(--red)}
@@ -87,6 +85,14 @@ section.content{padding:75px 0}
 .about-card h3{font-size:22px;margin:12px 0}
 .about-card p{font-size:17px;color:#aaa}
 
+/* CONTACT */
+.contact-section{padding:65px 0;background:linear-gradient(110deg,#19080b,#090909 70%);border-top:1px solid #76101d;scroll-margin-top:85px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:25px}
+.contact-card{background:#111;padding:25px;border:1px solid #6c1721;border-radius:10px}
+.contact-card h3{font-size:22px;margin-bottom:12px}
+.contact-card p{color:#bbb;font-size:18px;margin-bottom:18px;overflow-wrap:anywhere}
+.contact-card .btn{font-size:17px}
+
 /* FOOTER */
 footer{padding:40px 0 20px;background:#050505;border-top:1px solid #77101d}
 .footer-main{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}
@@ -98,7 +104,7 @@ footer{padding:40px 0 20px;background:#050505;border-top:1px solid #77101d}
 @media(max-width:760px){
  .nav{height:65px}
  .logo{font-size:19px}
- .menu{display:block;cursor:pointer}
+ .menu{display:block}
  .links{display:none;position:absolute;top:65px;left:0;width:100%;background:#0b0b0b;flex-direction:column;padding:20px;gap:18px;border-bottom:1px solid var(--red)}
  .links.active{display:flex}
  .links .btn{width:100%;text-align:center}
@@ -117,6 +123,7 @@ footer{padding:40px 0 20px;background:#050505;border-top:1px solid #77101d}
  .app-grid>div:first-child{order:2}
  .phone-art{height:200px}
  .about-grid{grid-template-columns:1fr}
+ .contact-grid{grid-template-columns:1fr}
  .footer-main{flex-direction:column;align-items:center;text-align:center}
  .footer-links{justify-content:center;gap:14px}
  .copyright{font-size:14px}
@@ -125,6 +132,7 @@ footer{padding:40px 0 20px;background:#050505;border-top:1px solid #77101d}
 </head>
 
 <body>
+
 <header>
  <div class="container nav">
   <a class="logo" href="#home"><b>RKAAN</b><span>ESPORTS</span></a>
@@ -141,6 +149,7 @@ footer{padding:40px 0 20px;background:#050505;border-top:1px solid #77101d}
 </header>
 
 <main>
+
 <section class="hero" id="home">
  <div class="container">
   <div class="hero-content">
@@ -235,9 +244,32 @@ footer{padding:40px 0 20px;background:#050505;border-top:1px solid #77101d}
   </div>
  </div>
 </section>
+
+<!-- DEDICATED CONTACT SECTION -->
+<section class="contact-section" id="contact">
+ <div class="container">
+  <h2 class="section-heading">CONTACT <span>US</span></h2>
+  <p class="section-sub">Need help? Get in touch with Rkaan eSports support.</p>
+
+  <div class="contact-grid">
+   <div class="contact-card">
+    <h3>✉ Email Support</h3>
+    <p>rkaanesports@gmail.com</p>
+    <a class="btn" href="mailto:rkaanesports@gmail.com">Send Email →</a>
+   </div>
+
+   <div class="contact-card">
+    <h3>◉ WhatsApp Support</h3>
+    <p>+91 8788803018</p>
+    <a class="btn" href="https://wa.me/918788803018" target="_blank" rel="noopener noreferrer">Chat on WhatsApp →</a>
+   </div>
+  </div>
+ </div>
+</section>
+
 </main>
 
-<footer id="contact">
+<footer>
  <div class="container">
   <div class="footer-main">
    <a class="logo" href="#home">RKAAN<span>ESPORTS</span></a>
@@ -259,9 +291,11 @@ footer{padding:40px 0 20px;background:#050505;border-top:1px solid #77101d}
 function toggleMenu(){
  document.getElementById('navLinks').classList.toggle('active');
 }
+
 function closeMenu(){
  document.getElementById('navLinks').classList.remove('active');
 }
 </script>
+
 </body>
 </html>
